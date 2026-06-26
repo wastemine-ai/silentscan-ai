@@ -1,0 +1,6 @@
+{
+  "name": "Secure Health AI & Nutrition Platform",
+  "description": "A HIPAA-compliant, secure AI health companion and nutrition adviser featuring client-side encryption, real-time symptom tracking, and patient progress charts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
